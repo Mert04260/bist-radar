@@ -2300,3 +2300,27 @@ ts,gun,saat,sym,tip,baslik,siddet,fiyat,detay
 2026-11-13T14:30:00+00:00,2026-11-13,17:30,MAGEN,kilit,Olasi tavan/taban kilidi,1.0,6.98,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
 2026-11-13T14:30:00+00:00,2026-11-13,17:30,PEKGY,kilit,Olasi tavan/taban kilidi,1.0,1.51,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
 2026-11-13T14:30:00+00:00,2026-11-13,17:30,SELEC,kilit,Olasi tavan/taban kilidi,1.0,101.6,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
+2026-12-03T06:45:00+00:00,2026-12-03,09:45,PEKGY,gap,Acilis boslugu (asagi),3.0,1.07,Acilis dunku kapanisa gore %-9.32 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,QUAGR,hacim,Hacim patlamasi,3.0,1.81,"11:00 barinda hacim, ayni saatin ortalamasinin 11.6 kati"
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,QUAGR,gap,Acilis boslugu (yukari),3.0,1.81,Acilis dunku kapanisa gore %+9.73 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,SDTTR,hacim,Hacim patlamasi,3.0,10.2,"11:00 barinda hacim, ayni saatin ortalamasinin 8.1 kati"
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,PASEU,hareket,Ani fiyat hareketi (yukari),2.62,27.3,Son 1 saatte %+5.24
+2026-12-03T06:45:00+00:00,2026-12-03,09:45,PEKGY,gunluk,Gunluk sert hareket (asagi),2.33,1.07,Onceki kapanisa gore %-9.32
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,SELEC,gunluk,Gunluk sert hareket (yukari),2.01,85.5,Onceki kapanisa gore %+8.02
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,SDTTR,hareket,Ani fiyat hareketi (yukari),1.93,10.2,Son 1 saatte %+3.87
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,SELEC,hareket,Ani fiyat hareketi (yukari),1.91,85.5,Son 1 saatte %+3.83
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,BTCIM,hareket,Ani fiyat hareketi (yukari),1.86,1.67,Son 1 saatte %+3.73
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,QUAGR,hareket,Ani fiyat hareketi (asagi),1.86,1.81,Son 1 saatte %-3.72
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,TMSN,hacim,Hacim patlamasi,1.84,45.06,"11:00 barinda hacim, ayni saatin ortalamasinin 4.6 kati"
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,BINHO,hareket,Ani fiyat hareketi (yukari),1.81,4.0,Son 1 saatte %+3.63
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,EUPWR,hareket,Ani fiyat hareketi (yukari),1.49,33.22,Son 1 saatte %+2.98
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,BINHO,gunluk,Gunluk sert hareket (yukari),1.46,4.0,Onceki kapanisa gore %+5.82
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,SDTTR,gap,Acilis boslugu (yukari),1.41,10.2,Acilis dunku kapanisa gore %+4.24 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,TMSN,hareket,Ani fiyat hareketi (yukari),1.32,45.06,Son 1 saatte %+2.64
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,KLSER,hareket,Ani fiyat hareketi (asagi),1.26,15.51,Son 1 saatte %-2.51
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,AKGRT,hacim,Hacim patlamasi,1.21,4.3,"11:00 barinda hacim, ayni saatin ortalamasinin 3.0 kati"
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,AKCNS,hacim,Hacim patlamasi,1.18,168.4,"11:00 barinda hacim, ayni saatin ortalamasinin 3.0 kati"
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,MGROS,birikim,Sessiz birikim,1.05,420.25,"Hacim ortalamanin 1.9 kati, fiyat bandi sadece %1.4"
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,BTCIM,hacim,Hacim patlamasi,1.03,1.67,"11:00 barinda hacim, ayni saatin ortalamasinin 2.6 kati"
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,MAGEN,gap,Acilis boslugu (asagi),1.03,2.84,Acilis dunku kapanisa gore %-3.10 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-03T08:00:00+00:00,2026-12-03,11:00,KCHOL,birikim,Sessiz birikim,1.0,190.8,"Hacim ortalamanin 1.8 kati, fiyat bandi sadece %1.3"
