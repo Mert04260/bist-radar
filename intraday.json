@@ -1,14 +1,25 @@
 {
  "surum": "v6",
  "mod": "gun-ici",
- "guncelleme": "03.12.2026 11:26",
- "veri_saat": "03.12 11:00",
- "gecikme_dk": 26,
- "bayat": false,
+ "guncelleme": "04.12.2026 09:53",
+ "veri_saat": "03.12 17:45",
+ "gecikme_dk": 968,
+ "bayat": true,
  "bar": "15m",
  "taranan": 128,
  "alinamayan": 0,
  "anomali": [
+  {
+   "tip": "hacim",
+   "baslik": "Hacim patlamasi",
+   "detay": "17:45 barinda hacim, ayni saatin ortalamasinin 13.8 kati",
+   "siddet": 3.0,
+   "sym": "BINHO",
+   "fiyat": 3.41,
+   "saat": "17:45",
+   "gun": "2026-12-03",
+   "ts": "2026-12-03T14:45:00+00:00"
+  },
   {
    "tip": "gap",
    "baslik": "Acilis boslugu (asagi)",
@@ -16,20 +27,9 @@
    "siddet": 3.0,
    "sym": "PEKGY",
    "fiyat": 1.07,
-   "saat": "09:45",
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T06:45:00+00:00"
-  },
-  {
-   "tip": "hacim",
-   "baslik": "Hacim patlamasi",
-   "detay": "11:00 barinda hacim, ayni saatin ortalamasinin 11.6 kati",
-   "siddet": 3.0,
-   "sym": "QUAGR",
-   "fiyat": 1.81,
-   "saat": "11:00",
-   "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
    "tip": "gap",
@@ -37,32 +37,43 @@
    "detay": "Acilis dunku kapanisa gore %+9.73 (bedelsiz/temettu duzeltmesi olabilir - teyit et)",
    "siddet": 3.0,
    "sym": "QUAGR",
-   "fiyat": 1.81,
-   "saat": "11:00",
+   "fiyat": 1.76,
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
+  },
+  {
+   "tip": "hareket",
+   "baslik": "Ani fiyat hareketi (asagi)",
+   "detay": "Son 1 saatte %-5.01",
+   "siddet": 2.51,
+   "sym": "BINHO",
+   "fiyat": 3.41,
+   "saat": "17:45",
+   "gun": "2026-12-03",
+   "ts": "2026-12-03T14:45:00+00:00"
+  },
+  {
+   "tip": "gunluk",
+   "baslik": "Gunluk sert hareket (asagi)",
+   "detay": "Onceki kapanisa gore %-9.79",
+   "siddet": 2.45,
+   "sym": "BINHO",
+   "fiyat": 3.41,
+   "saat": "17:45",
+   "gun": "2026-12-03",
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
    "tip": "hacim",
    "baslik": "Hacim patlamasi",
-   "detay": "11:00 barinda hacim, ayni saatin ortalamasinin 8.1 kati",
-   "siddet": 3.0,
-   "sym": "SDTTR",
-   "fiyat": 10.2,
-   "saat": "11:00",
+   "detay": "17:45 barinda hacim, ayni saatin ortalamasinin 6.0 kati",
+   "siddet": 2.4,
+   "sym": "BUCIM",
+   "fiyat": 4.03,
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
-  },
-  {
-   "tip": "hareket",
-   "baslik": "Ani fiyat hareketi (yukari)",
-   "detay": "Son 1 saatte %+5.24",
-   "siddet": 2.62,
-   "sym": "PASEU",
-   "fiyat": 27.3,
-   "saat": "11:00",
-   "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
    "tip": "gunluk",
@@ -71,75 +82,64 @@
    "siddet": 2.33,
    "sym": "PEKGY",
    "fiyat": 1.07,
-   "saat": "09:45",
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T06:45:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
    "tip": "gunluk",
    "baslik": "Gunluk sert hareket (yukari)",
-   "detay": "Onceki kapanisa gore %+8.02",
-   "siddet": 2.01,
-   "sym": "SELEC",
-   "fiyat": 85.5,
-   "saat": "11:00",
+   "detay": "Onceki kapanisa gore %+7.53",
+   "siddet": 1.88,
+   "sym": "PASEU",
+   "fiyat": 28.26,
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
-   "tip": "hareket",
-   "baslik": "Ani fiyat hareketi (yukari)",
-   "detay": "Son 1 saatte %+3.87",
-   "siddet": 1.93,
+   "tip": "gunluk",
+   "baslik": "Gunluk sert hareket (asagi)",
+   "detay": "Onceki kapanisa gore %-7.42",
+   "siddet": 1.85,
    "sym": "SDTTR",
-   "fiyat": 10.2,
-   "saat": "11:00",
+   "fiyat": 9.61,
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
-   "tip": "hareket",
-   "baslik": "Ani fiyat hareketi (yukari)",
-   "detay": "Son 1 saatte %+3.83",
-   "siddet": 1.91,
-   "sym": "SELEC",
-   "fiyat": 85.5,
-   "saat": "11:00",
+   "tip": "gunluk",
+   "baslik": "Gunluk sert hareket (yukari)",
+   "detay": "Onceki kapanisa gore %+6.90",
+   "siddet": 1.72,
+   "sym": "MAGEN",
+   "fiyat": 3.1,
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
-   "tip": "hareket",
-   "baslik": "Ani fiyat hareketi (yukari)",
-   "detay": "Son 1 saatte %+3.73",
-   "siddet": 1.86,
-   "sym": "BTCIM",
-   "fiyat": 1.67,
-   "saat": "11:00",
+   "tip": "gunluk",
+   "baslik": "Gunluk sert hareket (asagi)",
+   "detay": "Onceki kapanisa gore %-6.89",
+   "siddet": 1.72,
+   "sym": "TUPRS",
+   "fiyat": 327.75,
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   },
   {
-   "tip": "hareket",
-   "baslik": "Ani fiyat hareketi (asagi)",
-   "detay": "Son 1 saatte %-3.72",
-   "siddet": 1.86,
-   "sym": "QUAGR",
-   "fiyat": 1.81,
-   "saat": "11:00",
+   "tip": "gap",
+   "baslik": "Acilis boslugu (yukari)",
+   "detay": "Acilis dunku kapanisa gore %+4.24 (bedelsiz/temettu duzeltmesi olabilir - teyit et)",
+   "siddet": 1.41,
+   "sym": "SDTTR",
+   "fiyat": 9.61,
+   "saat": "17:45",
    "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
-  },
-  {
-   "tip": "hacim",
-   "baslik": "Hacim patlamasi",
-   "detay": "11:00 barinda hacim, ayni saatin ortalamasinin 4.6 kati",
-   "siddet": 1.84,
-   "sym": "TMSN",
-   "fiyat": 45.06,
-   "saat": "11:00",
-   "gun": "2026-12-03",
-   "ts": "2026-12-03T08:00:00+00:00"
+   "ts": "2026-12-03T14:45:00+00:00"
   }
  ]
 }
