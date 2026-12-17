@@ -2340,3 +2340,20 @@ ts,gun,saat,sym,tip,baslik,siddet,fiyat,detay
 2026-12-04T14:45:00+00:00,2026-12-04,17:45,PEKGY,hacim,Hacim patlamasi,1.11,0.97,"17:45 barinda hacim, ayni saatin ortalamasinin 2.8 kati"
 2026-12-04T14:45:00+00:00,2026-12-04,17:45,BINHO,kilit,Olasi tavan/taban kilidi,1.0,3.07,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
 2026-12-04T14:45:00+00:00,2026-12-04,17:45,PEKGY,kilit,Olasi tavan/taban kilidi,1.0,0.97,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,ASTOR,hacim,Hacim patlamasi,3.0,156.9,"16:30 barinda hacim, ayni saatin ortalamasinin 39.3 kati"
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,MAGEN,gap,Acilis boslugu (asagi),3.0,2.18,Acilis dunku kapanisa gore %-9.92 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,NETAS,gap,Acilis boslugu (yukari),3.0,46.64,Acilis dunku kapanisa gore %+9.84 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-17T10:45:00+00:00,2026-12-17,13:45,PEKGY,gap,Acilis boslugu (asagi),2.87,1.02,Acilis dunku kapanisa gore %-8.60 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,AEFES,hacim,Hacim patlamasi,2.83,15.46,"16:30 barinda hacim, ayni saatin ortalamasinin 7.1 kati"
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,MAGEN,gunluk,Gunluk sert hareket (asagi),2.48,2.18,Onceki kapanisa gore %-9.92
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,SELEC,gunluk,Gunluk sert hareket (yukari),2.48,100.7,Onceki kapanisa gore %+9.93
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,NETAS,gunluk,Gunluk sert hareket (yukari),2.46,46.64,Onceki kapanisa gore %+9.84
+2026-12-17T10:45:00+00:00,2026-12-17,13:45,PEKGY,gunluk,Gunluk sert hareket (yukari),2.42,1.02,Onceki kapanisa gore %+9.68
+2026-12-17T10:45:00+00:00,2026-12-17,13:45,KONTR,gap,Acilis boslugu (asagi),2.29,1.76,Acilis dunku kapanisa gore %-6.88 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-17T10:45:00+00:00,2026-12-17,13:45,KONTR,gunluk,Gunluk sert hareket (asagi),1.72,1.76,Onceki kapanisa gore %-6.88
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,AKSEN,gunluk,Gunluk sert hareket (yukari),1.52,64.55,Onceki kapanisa gore %+6.08
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,ASTOR,gunluk,Gunluk sert hareket (yukari),1.38,156.9,Onceki kapanisa gore %+5.51
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,PASEU,hareket,Ani fiyat hareketi (asagi),1.16,24.42,Son 1 saatte %-2.32
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,ADEL,hacim,Hacim patlamasi,1.03,18.09,"16:30 barinda hacim, ayni saatin ortalamasinin 2.6 kati"
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,MAGEN,kilit,Olasi tavan/taban kilidi,1.0,2.18,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
+2026-12-17T13:30:00+00:00,2026-12-17,16:30,NETAS,kilit,Olasi tavan/taban kilidi,1.0,46.64,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
