@@ -2357,3 +2357,58 @@ ts,gun,saat,sym,tip,baslik,siddet,fiyat,detay
 2026-12-17T13:30:00+00:00,2026-12-17,16:30,ADEL,hacim,Hacim patlamasi,1.03,18.09,"16:30 barinda hacim, ayni saatin ortalamasinin 2.6 kati"
 2026-12-17T13:30:00+00:00,2026-12-17,16:30,MAGEN,kilit,Olasi tavan/taban kilidi,1.0,2.18,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
 2026-12-17T13:30:00+00:00,2026-12-17,16:30,NETAS,kilit,Olasi tavan/taban kilidi,1.0,46.64,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,BUCIM,hacim,Hacim patlamasi,3.0,1.45,"16:00 barinda hacim, ayni saatin ortalamasinin 12.1 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ENERY,hacim,Hacim patlamasi,3.0,15.47,"16:00 barinda hacim, ayni saatin ortalamasinin 7.5 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,FROTO,hacim,Hacim patlamasi,3.0,63.9,"16:00 barinda hacim, ayni saatin ortalamasinin 11.3 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ISMEN,hacim,Hacim patlamasi,3.0,25.28,"16:00 barinda hacim, ayni saatin ortalamasinin 8.4 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,MAGEN,gap,Acilis boslugu (asagi),3.0,2.28,Acilis dunku kapanisa gore %-9.63 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,NETAS,hacim,Hacim patlamasi,3.0,49.28,"16:00 barinda hacim, ayni saatin ortalamasinin 8.4 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,NETAS,gap,Acilis boslugu (yukari),3.0,49.28,Acilis dunku kapanisa gore %+9.99 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-18T10:45:00+00:00,2026-12-18,13:45,PEKGY,gap,Acilis boslugu (asagi),3.0,0.9,Acilis dunku kapanisa gore %-11.76 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,SELEC,hareket,Ani fiyat hareketi (yukari),3.0,106.4,Son 1 saatte %+9.80
+2026-12-18T10:45:00+00:00,2026-12-18,13:45,PEKGY,gunluk,Gunluk sert hareket (asagi),2.94,0.9,Onceki kapanisa gore %-11.76
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,KARSN,hacim,Hacim patlamasi,2.78,6.09,"16:00 barinda hacim, ayni saatin ortalamasinin 6.9 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ENERY,hareket,Ani fiyat hareketi (asagi),2.72,15.47,Son 1 saatte %-5.44
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,SAYAS,hacim,Hacim patlamasi,2.59,35.5,"16:00 barinda hacim, ayni saatin ortalamasinin 6.5 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,TUKAS,hacim,Hacim patlamasi,2.58,1.77,"16:00 barinda hacim, ayni saatin ortalamasinin 6.5 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,AHGAZ,hareket,Ani fiyat hareketi (asagi),2.52,46.4,Son 1 saatte %-5.03
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ECILC,hacim,Hacim patlamasi,2.48,43.58,"16:00 barinda hacim, ayni saatin ortalamasinin 6.2 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,TUREX,hacim,Hacim patlamasi,2.1,4.02,"16:00 barinda hacim, ayni saatin ortalamasinin 5.2 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,VAKBN,hacim,Hacim patlamasi,2.07,26.38,"16:00 barinda hacim, ayni saatin ortalamasinin 5.2 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,GARAN,hacim,Hacim patlamasi,1.97,140.0,"16:00 barinda hacim, ayni saatin ortalamasinin 4.9 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,FROTO,hareket,Ani fiyat hareketi (yukari),1.95,63.9,Son 1 saatte %+3.90
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ARCLK,hacim,Hacim patlamasi,1.84,58.55,"16:00 barinda hacim, ayni saatin ortalamasinin 4.6 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,AGHOL,hacim,Hacim patlamasi,1.8,23.98,"16:00 barinda hacim, ayni saatin ortalamasinin 4.5 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,IZENR,gunluk,Gunluk sert hareket (asagi),1.77,3.42,Onceki kapanisa gore %-7.07
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ADEL,hacim,Hacim patlamasi,1.53,17.75,"16:00 barinda hacim, ayni saatin ortalamasinin 3.8 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ODAS,hacim,Hacim patlamasi,1.52,3.41,"16:00 barinda hacim, ayni saatin ortalamasinin 3.8 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ZOREN,hacim,Hacim patlamasi,1.47,1.15,"16:00 barinda hacim, ayni saatin ortalamasinin 3.7 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,KORDS,hacim,Hacim patlamasi,1.46,2.23,"16:00 barinda hacim, ayni saatin ortalamasinin 3.6 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,VESBE,hacim,Hacim patlamasi,1.46,3.0,"16:00 barinda hacim, ayni saatin ortalamasinin 3.7 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ISCTR,hacim,Hacim patlamasi,1.43,11.13,"16:00 barinda hacim, ayni saatin ortalamasinin 3.6 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,NETAS,gunluk,Gunluk sert hareket (yukari),1.42,49.28,Onceki kapanisa gore %+5.66
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,SELEC,gunluk,Gunluk sert hareket (yukari),1.42,106.4,Onceki kapanisa gore %+5.66
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,KCHOL,hacim,Hacim patlamasi,1.41,181.9,"16:00 barinda hacim, ayni saatin ortalamasinin 3.5 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ULKER,hacim,Hacim patlamasi,1.41,58.45,"16:00 barinda hacim, ayni saatin ortalamasinin 3.5 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,AYGAZ,hacim,Hacim patlamasi,1.34,237.9,"16:00 barinda hacim, ayni saatin ortalamasinin 3.4 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,BUCIM,hareket,Ani fiyat hareketi (asagi),1.34,1.45,Son 1 saatte %-2.68
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,AKSA,hacim,Hacim patlamasi,1.3,9.96,"16:00 barinda hacim, ayni saatin ortalamasinin 3.2 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ENERY,gunluk,Gunluk sert hareket (asagi),1.24,15.47,Onceki kapanisa gore %-4.98
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,TUPRS,gunluk,Gunluk sert hareket (yukari),1.22,344.5,Onceki kapanisa gore %+4.87
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,AHGAZ,gunluk,Gunluk sert hareket (asagi),1.18,46.4,Onceki kapanisa gore %-4.72
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,HALKB,hacim,Hacim patlamasi,1.18,34.94,"16:00 barinda hacim, ayni saatin ortalamasinin 3.0 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,QUAGR,hacim,Hacim patlamasi,1.18,1.45,"16:00 barinda hacim, ayni saatin ortalamasinin 3.0 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,BUCIM,gunluk,Gunluk sert hareket (asagi),1.15,1.45,Onceki kapanisa gore %-4.61
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,MAGEN,gunluk,Gunluk sert hareket (yukari),1.15,2.28,Onceki kapanisa gore %+4.59
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,TTKOM,hacim,Hacim patlamasi,1.14,41.82,"16:00 barinda hacim, ayni saatin ortalamasinin 2.9 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,SELEC,hacim,Hacim patlamasi,1.12,106.4,"16:00 barinda hacim, ayni saatin ortalamasinin 2.8 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,KCAER,hacim,Hacim patlamasi,1.08,9.1,"16:00 barinda hacim, ayni saatin ortalamasinin 2.7 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,MGROS,hacim,Hacim patlamasi,1.08,412.0,"16:00 barinda hacim, ayni saatin ortalamasinin 2.7 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,CLEBI,hacim,Hacim patlamasi,1.07,1252.0,"16:00 barinda hacim, ayni saatin ortalamasinin 2.7 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,BRSAN,hacim,Hacim patlamasi,1.06,693.0,"16:00 barinda hacim, ayni saatin ortalamasinin 2.6 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,MIATK,gunluk,Gunluk sert hareket (yukari),1.06,23.12,Onceki kapanisa gore %+4.24
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,EKGYO,hacim,Hacim patlamasi,1.05,15.14,"16:00 barinda hacim, ayni saatin ortalamasinin 2.6 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,HEKTS,gunluk,Gunluk sert hareket (yukari),1.05,1.49,Onceki kapanisa gore %+4.20
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,ENJSA,hacim,Hacim patlamasi,1.04,105.4,"16:00 barinda hacim, ayni saatin ortalamasinin 2.6 kati"
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,TTRAK,gunluk,Gunluk sert hareket (yukari),1.01,353.75,Onceki kapanisa gore %+4.04
+2026-12-18T13:00:00+00:00,2026-12-18,16:00,TUPRS,hacim,Hacim patlamasi,1.01,344.5,"16:00 barinda hacim, ayni saatin ortalamasinin 2.5 kati"
