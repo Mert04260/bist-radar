@@ -2477,3 +2477,32 @@ ts,gun,saat,sym,tip,baslik,siddet,fiyat,detay
 2026-12-23T14:00:00+00:00,2026-12-23,17:00,GLYHO,gunluk,Gunluk sert hareket (yukari),1.09,15.27,Onceki kapanisa gore %+4.37
 2026-12-23T14:15:00+00:00,2026-12-23,17:15,SELEC,gap,Acilis boslugu (asagi),1.06,104.0,Acilis dunku kapanisa gore %-3.17 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
 2026-12-23T14:15:00+00:00,2026-12-23,17:15,AGESA,kilit,Olasi tavan/taban kilidi,1.0,205.5,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
+2026-12-24T10:45:00+00:00,2026-12-24,13:45,PEKGY,gap,Acilis boslugu (yukari),3.0,0.75,Acilis dunku kapanisa gore %+11.94 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-24T10:45:00+00:00,2026-12-24,13:45,PEKGY,gunluk,Gunluk sert hareket (yukari),2.99,0.75,Onceki kapanisa gore %+11.94
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,BIZIM,hacim,Hacim patlamasi,2.84,11.88,"17:00 barinda hacim, ayni saatin ortalamasinin 7.1 kati"
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,ECILC,gunluk,Gunluk sert hareket (yukari),2.57,44.56,Onceki kapanisa gore %+10.30
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,SELEC,gunluk,Gunluk sert hareket (yukari),2.53,114.4,Onceki kapanisa gore %+10.11
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,DEVA,gunluk,Gunluk sert hareket (yukari),2.21,75.05,Onceki kapanisa gore %+8.85
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,PASEU,hareket,Ani fiyat hareketi (yukari),2.11,21.74,Son 1 saatte %+4.22
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,PASEU,gunluk,Gunluk sert hareket (yukari),2.04,21.74,Onceki kapanisa gore %+8.16
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,TKFEN,gunluk,Gunluk sert hareket (yukari),2.02,181.7,Onceki kapanisa gore %+8.09
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,DEVA,hacim,Hacim patlamasi,1.87,75.05,"17:00 barinda hacim, ayni saatin ortalamasinin 4.7 kati"
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,VAKKO,hacim,Hacim patlamasi,1.8,39.0,"17:00 barinda hacim, ayni saatin ortalamasinin 4.5 kati"
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,ANHYT,gap,Acilis boslugu (yukari),1.54,81.05,Acilis dunku kapanisa gore %+4.62 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,MAGEN,gap,Acilis boslugu (asagi),1.44,1.87,Acilis dunku kapanisa gore %-4.32 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,KAREL,gunluk,Gunluk sert hareket (yukari),1.43,3.89,Onceki kapanisa gore %+5.71
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,ISCTR,gunluk,Gunluk sert hareket (yukari),1.41,12.95,Onceki kapanisa gore %+5.63
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,KONYA,hacim,Hacim patlamasi,1.25,2580.0,"17:00 barinda hacim, ayni saatin ortalamasinin 3.1 kati"
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,DEVA,gap,Acilis boslugu (yukari),1.23,75.05,Acilis dunku kapanisa gore %+3.70 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,BINHO,gunluk,Gunluk sert hareket (yukari),1.22,2.8,Onceki kapanisa gore %+4.87
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,GWIND,hacim,Hacim patlamasi,1.19,17.13,"17:00 barinda hacim, ayni saatin ortalamasinin 3.0 kati"
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,REEDR,gap,Acilis boslugu (asagi),1.14,1.78,Acilis dunku kapanisa gore %-3.43 (bedelsiz/temettu duzeltmesi olabilir - teyit et)
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,ISGYO,gunluk,Gunluk sert hareket (yukari),1.12,16.75,Onceki kapanisa gore %+4.49
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,ALTNY,gunluk,Gunluk sert hareket (yukari),1.1,11.14,Onceki kapanisa gore %+4.40
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,MAGEN,hareket,Ani fiyat hareketi (yukari),1.09,1.87,Son 1 saatte %+2.19
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,AYDEM,gunluk,Gunluk sert hareket (yukari),1.07,15.54,Onceki kapanisa gore %+4.30
+2026-12-24T10:45:00+00:00,2026-12-24,13:45,KONTR,hacim,Hacim patlamasi,1.06,1.66,"13:45 barinda hacim, ayni saatin ortalamasinin 2.6 kati"
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,HALKB,gunluk,Gunluk sert hareket (yukari),1.03,38.52,Onceki kapanisa gore %+4.11
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,ECILC,kilit,Olasi tavan/taban kilidi,1.0,44.56,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
+2026-12-24T14:00:00+00:00,2026-12-24,17:00,EGEEN,gunluk,Gunluk sert hareket (yukari),1.0,3890.0,Onceki kapanisa gore %+4.01
+2026-12-24T14:15:00+00:00,2026-12-24,17:15,SELEC,kilit,Olasi tavan/taban kilidi,1.0,114.4,Son 1 saatte fiyat neredeyse hic oynamadi - emir defteri kilitli olabilir
